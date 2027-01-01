@@ -35,5 +35,6 @@
 {"date":"2026-12-28","day":34,"weekday":"周一","kind":"new","title":"片假名的拗音、小 ッ 和外来语的小字","subtitle":"キャ シュ チョ、小 ッ，还有只在片假名里出现的 ファ、ティ","minutes":30},
 {"date":"2026-12-29","day":35,"weekday":"周二","kind":"new","title":"读真正的片假名词","subtitle":"不学新字：读地名、吃的、漫画里的词，再用片假名写自己的英文名字","minutes":30},
 {"date":"2026-12-30","day":36,"weekday":"周三","kind":"check","title":"片假名过关检查","subtitle":"46 个基本片假名，两分钟内全部读对；再写一张日语的新年贺卡","minutes":20},
-{"date":"2026-12-31","day":37,"weekday":"周四","kind":"new","title":"自我介绍：はじめまして","subtitle":"六句话介绍自己：名字、年龄、从哪里来、喜欢什么","minutes":30}
+{"date":"2026-12-31","day":37,"weekday":"周四","kind":"new","title":"自我介绍：はじめまして","subtitle":"六句话介绍自己：名字、年龄、从哪里来、喜欢什么","minutes":30},
+{"date":"2027-01-01","day":38,"weekday":"周五","kind":"new","title":"数字：从 1 数到 99","subtitle":"先学 0 到 10 的读法，再像搭积木一样拼出两位数","minutes":30}
 ]}
